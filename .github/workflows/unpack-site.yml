@@ -23,7 +23,6 @@ jobs:
       - name: Extract website
         run: |
           unzip -o atelier_wood_exact_logo_watermark_netlify.zip -d .
-          rm -f index(4).html
 
       - name: Commit extracted website
         run: |
