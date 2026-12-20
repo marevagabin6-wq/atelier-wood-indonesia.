@@ -1,0 +1,36 @@
+name: Publish static website files
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "atelier_wood_exact_logo_watermark_netlify.zip"
+      - ".github/workflows/unpack-site.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Extract website
+        run: |
+          unzip -o atelier_wood_exact_logo_watermark_netlify.zip -d .
+          rm -f index(4).html
+
+      - name: Commit extracted website
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html about.html collections.html supply.html quality.html journal.html contact.html assets/ README.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish Atelier Wood website files"
+            git push
+          fi
