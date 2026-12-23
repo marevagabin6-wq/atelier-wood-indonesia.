@@ -1,15 +1,17 @@
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    const path = url.pathname.replace(/\\/+$/, "") || "/";
+    const path = url.pathname.endsWith("/") && url.pathname.length > 1
+      ? url.pathname.slice(0, -1)
+      : url.pathname;
 
-    // Always serve the welcome page at the site root.
+    // The site root must always open the welcome page.
     if (path === "/") {
       url.pathname = "/index.html";
       return env.ASSETS.fetch(new Request(url, request));
     }
 
-    // Explicit, predictable routes for the main site and timber profiles.
+    // Clean routes for the main site and timber profiles.
     const routes = {
       "/home": "/home.html",
       "/collections": "/collections.html",
