@@ -1,11 +1,25 @@
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    const path = url.pathname.replace(/\\/+$/, "") || "/";
 
-    // Support clean timber profile URLs as well as their .html filenames.
-    const cleanPath = url.pathname.replace(/\/$/, "");
-    if (["/teak", "/mahogany", "/mango"].includes(cleanPath)) {
-      url.pathname = cleanPath + ".html";
+    // Always serve the welcome page at the site root.
+    if (path === "/") {
+      url.pathname = "/index.html";
+      return env.ASSETS.fetch(new Request(url, request));
+    }
+
+    // Explicit, predictable routes for the main site and timber profiles.
+    const routes = {
+      "/home": "/home.html",
+      "/collections": "/collections.html",
+      "/teak": "/teak.html",
+      "/mahogany": "/mahogany.html",
+      "/mango": "/mango.html"
+    };
+
+    if (routes[path]) {
+      url.pathname = routes[path];
       return env.ASSETS.fetch(new Request(url, request));
     }
 
