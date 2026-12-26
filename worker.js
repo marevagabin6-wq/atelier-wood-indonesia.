@@ -18,16 +18,17 @@ export default {
       "/teak": "/teak.html",
       "/mahogany": "/mahogany.html",
       "/mango": "/mango.html",
-      "/teak-burl": "/teak-burl.html",
-      "/chumber-burl": "/chumber-burl.html",
-      "/sunburst-burl": "/sunburst-burl.html",
+      "/spalted-tamarind": "/spalted-tamarind.html",
       "/amboyna-burl": "/amboyna-burl.html",
-      "/curly-suren": "/curly-suren.html",
-      "/curly-mango": "/curly-mango.html",
-      "/merbau-burl": "/merbau-burl.html",
-      "/asian-rosewood": "/asian-rosewood.html",
-      "/curly-cocoa": "/curly-cocoa.html",
-      "/spalted-tamarind": "/spalted-tamarind.html"
+      "/brown-curly-wood": "/brown-curly-wood.html",
+      "/camphor-wood": "/camphor-wood.html",
+      "/teak-burl": "/teak-burl.html",
+      "/suren-wood": "/suren-wood.html",
+      "/asean-rosewood": "/asean-rosewood.html",
+      "/mango-curly-wood": "/mango-curly-wood.html",
+      "/amboyna-burl-large": "/amboyna-burl-large.html",
+      "/amboyna-sunburst-burl": "/amboyna-sunburst-burl.html",
+      "/merbau-wood": "/merbau-wood.html"
     };
 
     if (routes[path]) {
