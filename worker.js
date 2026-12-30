@@ -6,14 +6,17 @@ var worker_default = {
       ? url.pathname.slice(0, -1)
       : url.pathname;
 
-    if (path === "/") {
-      url.pathname = "/index.html";
-      return env.ASSETS.fetch(new Request(url, request));
-    }
-
+    // Let Cloudflare Static Assets resolve "/" to index.html.
+    // Do not rewrite "/" to "/index.html" here: that can trigger
+    // a redirect loop when the asset handler applies HTML routing.
     const routes = {
       "/home": "/home.html",
+      "/about": "/about.html",
+      "/supply": "/supply.html",
+      "/quality": "/quality.html",
+      "/contact": "/contact.html",
       "/collections": "/collections.html",
+      "/journal": "/journal.html",
       "/teak": "/teak.html",
       "/mahogany": "/mahogany.html",
       "/mango": "/mango.html",
