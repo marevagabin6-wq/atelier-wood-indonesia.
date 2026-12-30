@@ -6,12 +6,9 @@ var worker_default = {
       ? url.pathname.slice(0, -1)
       : url.pathname;
 
-    if (path === "/") {
-      url.pathname = "/index.html";
-      return env.ASSETS.fetch(new Request(url, request));
-    }
-
-    const routes = {
+    // Let Cloudflare Static Assets serve index.html for the root path.
+    // Rewriting / to /index.html here can create a redirect loop.
+const routes = {
       "/home": "/home.html",
       "/collections": "/collections.html",
       "/teak": "/teak.html",
