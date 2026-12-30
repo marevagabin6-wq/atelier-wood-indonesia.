@@ -1,42 +1,38 @@
 <!doctype html>
-<html lang="en">
-<head>
+<html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Journal by Atelier Wood Indonesia — notes on Indonesian timber, natural grain, material character and thoughtful wood selection.">
+<meta name="description" content="Explore the natural character and figured grain of selected Indonesian timber at Atelier Wood Indonesia.">
 <title>Journal | Atelier Wood Indonesia</title>
 <style>
-:root{--ink:#28251f;--muted:#777166;--paper:#f6f4ef;--line:#ded9cf;--wood:#8b7254}
+:root{--ink:#29261f;--muted:#777166;--paper:#f6f4ef;--line:#ded9cf;--wood:#8b7254}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
-.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
-header{border-bottom:1px solid var(--line);background:#faf9f6}
-.nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:28px}
-.brand{font-family:Georgia,serif;font-size:19px;letter-spacing:2px;color:var(--ink);text-decoration:none;white-space:nowrap}.brand small{display:block;font:10px Arial,sans-serif;letter-spacing:4px;text-align:center;margin-top:3px}
-.links{display:flex;gap:23px;flex-wrap:wrap}.links a{font-size:12px;letter-spacing:.4px;color:#5d584e;text-decoration:none}.links a:hover{color:var(--wood)}
-.btn{border:1px solid #88765f;padding:10px 15px;color:var(--ink);font-size:11px;text-decoration:none;letter-spacing:.6px;white-space:nowrap}
-.hero{padding:86px 0 58px;max-width:780px}.eyebrow{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--wood)}h1{font:normal clamp(42px,6vw,68px)/1.08 Georgia,serif;letter-spacing:-1.8px;margin:18px 0 20px}.intro{font:17px/1.8 Georgia,serif;color:#6c665c;max-width:680px}
-.rule{border-top:1px solid var(--line);margin:0 0 32px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;padding-bottom:90px}
-article{background:#fbfaf7;border:1px solid var(--line);padding:30px;min-height:245px;display:flex;flex-direction:column}
-.number{font-size:10px;letter-spacing:1.8px;color:var(--wood)}h2{font:normal 27px/1.2 Georgia,serif;margin:17px 0 12px}article p{font-size:13px;line-height:1.8;color:var(--muted);margin:0 0 24px}article a{margin-top:auto;font-size:10px;letter-spacing:1.4px;text-decoration:none;color:var(--ink);border-bottom:1px solid #b7a58e;padding-bottom:5px;width:max-content}
+.wrap{width:min(1160px,calc(100% - 44px));margin:auto}header{border-bottom:1px solid var(--line);background:#faf9f6}
+.nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:28px}.brand{font:19px Georgia,serif;letter-spacing:2px;color:var(--ink);text-decoration:none;white-space:nowrap}.brand small{display:block;font:10px Arial,sans-serif;letter-spacing:4px;text-align:center;margin-top:3px}
+.links{display:flex;gap:21px;flex-wrap:wrap}.links a{font-size:12px;color:#5d584e;text-decoration:none}.links a:hover{color:var(--wood)}.btn{border:1px solid #88765f;padding:10px 15px;color:var(--ink);font-size:11px;text-decoration:none;letter-spacing:.6px;white-space:nowrap}
+.hero{padding:76px 0 48px;max-width:780px}.eyebrow,.meta{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--wood)}h1{font:normal clamp(42px,6vw,66px)/1.08 Georgia,serif;letter-spacing:-1.5px;margin:18px 0}.intro{font:17px/1.8 Georgia,serif;color:#6c665c;max-width:690px}
+.section-head{border-top:1px solid var(--line);padding:24px 0 20px;display:flex;justify-content:space-between;gap:15px;align-items:end}.section-head h2{font:normal 25px Georgia,serif;margin:0}.section-head p{font-size:11px;color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 24px;padding-bottom:85px}
+article{background:#fbfaf7;border:1px solid var(--line);min-width:0}.photos{display:grid;grid-template-columns:1fr 1fr;gap:3px;background:#e8e3d9}.photos.single{grid-template-columns:1fr}.photo{position:relative;display:block;overflow:hidden;background:#e9e5dd;aspect-ratio:1.28}.photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .45s ease}.photo:hover img{transform:scale(1.025)}.photo span{position:absolute;left:10px;bottom:9px;background:rgba(250,249,246,.9);padding:3px 7px;font-size:9px;letter-spacing:1.2px;color:#514a3f}
+.info{padding:20px 22px 22px}.info h3{font:normal 25px/1.2 Georgia,serif;margin:7px 0 8px}.info p{font-size:12px;color:var(--muted);margin:0}.count{font-size:9px;letter-spacing:1.3px;color:#8a806f;text-transform:uppercase}
 footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:11px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot a{color:var(--muted);text-decoration:none;margin-left:18px}
-@media(max-width:760px){.nav{padding:18px 0;align-items:flex-start;flex-wrap:wrap}.links{order:3;width:100%;gap:14px}.btn{margin-left:auto}.hero{padding:58px 0 40px}.grid{grid-template-columns:1fr;gap:14px}article{min-height:220px}}
-</style>
-</head>
-<body>
-<header><div class="wrap nav">
-<a class="brand" href="index.html">ATELIER WOOD<small>INDONESIA</small></a>
-<nav class="links"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="collections.html">Collections</a><a href="supply.html">Our Supply</a><a href="quality.html">Quality</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></nav>
-<a class="btn" href="contact.html">Request a quotation ↗</a>
-</div></header>
-<main class="wrap">
-<section class="hero"><div class="eyebrow">Atelier Wood Indonesia · Journal</div><h1>Stories in the grain.<br>Notes from the material.</h1><p class="intro">A closer look at Indonesian wood, its natural character, and the considerations behind selecting distinctive timber. Thoughtful notes from our work with the material.</p></section>
-<div class="rule"></div>
+@media(max-width:760px){.nav{padding:18px 0;align-items:flex-start;flex-wrap:wrap}.links{order:3;width:100%;gap:14px}.btn{margin-left:auto}.hero{padding:55px 0 35px}.grid{grid-template-columns:1fr;gap:15px}.section-head{align-items:start;flex-direction:column}.info{padding:17px}.photo{aspect-ratio:1.15}}
+</style></head><body>
+<header><div class="wrap nav"><a class="brand" href="index.html">ATELIER WOOD<small>INDONESIA</small></a>
+<nav class="links"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="collections.html">Collections</a><a href="supply.html">Our Supply</a><a href="quality.html">Quality</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></nav><a class="btn" href="contact.html">Request a quotation ↗</a></div></header>
+<main class="wrap"><section class="hero"><div class="eyebrow">Atelier Wood Indonesia · Journal</div><h1>Stories in the grain.<br>Notes from the material.</h1><p class="intro">A closer look at distinctive timber and the natural patterns that make every piece individual. Explore the photographs and discover the character of each wood.</p></section>
+<div class="section-head"><h2>Material gallery</h2><p>Original product photographs · Front and back views where available</p></div>
 <section class="grid">
-<article><div class="number">FIELD NOTE 01 · MATERIAL CHARACTER</div><h2>Reading the character of natural wood</h2><p>Colour, grain direction, figure and natural variation all contribute to the identity of a piece. Learn what to observe before choosing a board or slab.</p><a href="contact.html">DISCUSS A MATERIAL ↗</a></article>
-<article><div class="number">FIELD NOTE 02 · FIGURED WOOD</div><h2>Understanding burl and figured grain</h2><p>Burl eyes, curls and rippling patterns are formed by the wood itself. Their appearance can change with light, viewing angle and finishing.</p><a href="collections.html">EXPLORE THE COLLECTION ↗</a></article>
-<article><div class="number">FIELD NOTE 03 · SELECTION</div><h2>What to check before selecting a slab</h2><p>Dimensions, weight, moisture content, surface condition and intended application should be reviewed together before a material is confirmed for a project.</p><a href="contact.html">MAKE AN INQUIRY ↗</a></article>
-<article><div class="number">FIELD NOTE 04 · CRAFT & APPLICATION</div><h2>One material, many possibilities</h2><p>Distinctive timber can become furniture, interior accents, instrument components or collectible craft. The right application begins with understanding the piece.</p><a href="collections.html">VIEW AVAILABLE PIECES ↗</a></article>
-</section>
-</main>
+<article><div class="photos"><a class="photo" href="ASEAN_rosewood.gambar1.jpeg" target="_blank"><img src="ASEAN_rosewood.gambar1.jpeg" alt="ASEAN Rosewood, front view"><span>FRONT</span></a><a class="photo" href="ASEAN_rosewood.gambar2.jpeg" target="_blank"><img src="ASEAN_rosewood.gambar2.jpeg" alt="ASEAN Rosewood, back view"><span>BACK</span></a></div><div class="info"><div class="count">01 · Two views</div><h3>ASEAN Rosewood</h3><p>Natural grain and character, shown from both sides.</p></div></article>
+<article><div class="photos"><a class="photo" href="Amboyna_burl.gambar1.jpeg" target="_blank"><img src="Amboyna_burl.gambar1.jpeg" alt="Amboyna Burl, front view"><span>FRONT</span></a><a class="photo" href="Amboyna_burl.gambar2.jpeg" target="_blank"><img src="Amboyna_burl.gambar2.jpeg" alt="Amboyna Burl, back view"><span>BACK</span></a></div><div class="info"><div class="count">02 · Two views</div><h3>Amboyna Burl</h3><p>Distinctive burl figure and natural variation.</p></div></article>
+<article><div class="photos"><a class="photo" href="Brown_curly_wood.gambar1.jpeg" target="_blank"><img src="Brown_curly_wood.gambar1.jpeg" alt="Brown Curly Wood, front view"><span>FRONT</span></a><a class="photo" href="Brown_curly_wood.gambar2.jpeg" target="_blank"><img src="Brown_curly_wood.gambar2.jpeg" alt="Brown Curly Wood, back view"><span>BACK</span></a></div><div class="info"><div class="count">03 · Two views</div><h3>Brown Curly Wood</h3><p>Flowing curl patterns across the natural surface.</p></div></article>
+<article><div class="photos"><a class="photo" href="Champor_wood.gambar1.jpeg" target="_blank"><img src="Champor_wood.gambar1.jpeg" alt="Champor Wood, front view"><span>FRONT</span></a><a class="photo" href="Champoor_wood.gambar2.jpeg" target="_blank"><img src="Champoor_wood.gambar2.jpeg" alt="Champor Wood, back view"><span>BACK</span></a></div><div class="info"><div class="count">04 · Two views</div><h3>Champor Wood</h3><p>Two perspectives of the same material selection.</p></div></article>
+<article><div class="photos"><a class="photo" href="Merbau_wood.gambar1.jpeg" target="_blank"><img src="Merbau_wood.gambar1.jpeg" alt="Merbau Wood, front view"><span>FRONT</span></a><a class="photo" href="merbau gambar 1.jpeg" target="_blank"><img src="merbau gambar 1.jpeg" alt="Merbau Wood, additional view"><span>ADDITIONAL VIEW</span></a></div><div class="info"><div class="count">05 · Two photographs</div><h3>Merbau Wood</h3><p>Natural tone and grain in two photographs.</p></div></article>
+<article><div class="photos"><a class="photo" href="Spalted_tamarin.gambar1.jpeg" target="_blank"><img src="Spalted_tamarin.gambar1.jpeg" alt="Spalted Tamarind, front view"><span>FRONT</span></a><a class="photo" href="Spalted_Tamarind.gambar2.JPG.jpeg" target="_blank"><img src="Spalted_Tamarind.gambar2.JPG.jpeg" alt="Spalted Tamarind, back view"><span>BACK</span></a></div><div class="info"><div class="count">06 · Two views</div><h3>Spalted Tamarind</h3><p>Organic spalting lines and naturally varied figure.</p></div></article>
+<article><div class="photos"><a class="photo" href="Suren_wood.gambar1.jpeg" target="_blank"><img src="Suren_wood.gambar1.jpeg" alt="Suren Wood, front view"><span>FRONT</span></a><a class="photo" href="Suren_wood.gambar2.jpeg" target="_blank"><img src="Suren_wood.gambar2.jpeg" alt="Suren Wood, back view"><span>BACK</span></a></div><div class="info"><div class="count">07 · Three photographs</div><h3>Suren Wood</h3><p>Front, back and an additional detail photograph.</p><a class="count" href="Suren_wood.gambar3.jpeg" target="_blank">VIEW THIRD PHOTO ↗</a></div><div hidden><img src="Suren_wood.gambar3.jpeg" alt="Suren Wood additional photograph"></div></article>
+<article><div class="photos single"><a class="photo" href="manggo curly wood 1.jpeg" target="_blank"><img src="manggo curly wood 1.jpeg" alt="Mango Curly Wood photograph"><span>PRODUCT VIEW</span></a></div><div class="info"><div class="count">08 · One photograph</div><h3>Mango Curly Wood</h3><p>Curly grain pattern captured in the original photograph.</p></div></article>
+<article><div class="photos single"><a class="photo" href="sunburst amboyna gambar 1.jpeg" target="_blank"><img src="sunburst amboyna gambar 1.jpeg" alt="Sunburst Amboyna photograph"><span>PRODUCT VIEW</span></a></div><div class="info"><div class="count">09 · One photograph</div><h3>Sunburst Amboyna</h3><p>A striking natural figure shown in the available photograph.</p></div></article>
+<article><div class="photos single"><a class="photo" href="sunburst gambar 2.jpeg" target="_blank"><img src="sunburst gambar 2.jpeg" alt="Sunburst wood photograph"><span>PRODUCT VIEW</span></a></div><div class="info"><div class="count">10 · One photograph</div><h3>Sunburst</h3><p>Natural pattern and surface character.</p></div></article>
+<article><div class="photos"><a class="photo" href="teak burl.gambar 1.jpeg" target="_blank"><img src="teak burl.gambar 1.jpeg" alt="Teak Burl, front view"><span>FRONT</span></a><a class="photo" href="teak burl.gambar 2.jpeg" target="_blank"><img src="teak burl.gambar 2.jpeg" alt="Teak Burl, back view"><span>BACK</span></a></div><div class="info"><div class="count">11 · Two views</div><h3>Teak Burl</h3><p>Expressive burl figure shown from both sides.</p></div></article>
+</section></main>
 <footer><div class="wrap foot"><span>© 2026 Atelier Wood Indonesia · Indonesian Timber · Global Connection</span><div><a href="https://wa.me/6285791153694">WhatsApp</a><a href="https://www.instagram.com/atelierwoodindonesia_/">Instagram</a><a href="mailto:atelierwoodindonesia@gmail.com">Email</a></div></div></footer>
 </body></html>
