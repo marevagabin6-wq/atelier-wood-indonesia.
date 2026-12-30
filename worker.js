@@ -6,9 +6,13 @@ var worker_default = {
       ? url.pathname.slice(0, -1)
       : url.pathname;
 
-    // Let Cloudflare Static Assets resolve "/" to index.html.
-    // Do not rewrite "/" to "/index.html" here: that can trigger
-    // a redirect loop when the asset handler applies HTML routing.
+    // Always open the branded welcome screen when visitors enter the root URL.
+    // Use a browser redirect (rather than an internal asset rewrite) so the
+    // Static Assets HTML handler cannot loop or select another page.
+    if (path === "/") {
+      return Response.redirect(new URL("/index.html", request.url), 302);
+    }
+
     const routes = {
       "/home": "/home.html",
       "/about": "/about.html",
