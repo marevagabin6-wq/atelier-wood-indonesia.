@@ -30,6 +30,11 @@ var worker_default = {
       "/merbau-wood": "/merbau-wood.html"
     };
 
+    if (path === "/") {
+      url.pathname = "/index.html";
+      return env.ASSETS.fetch(new Request(url, request));
+    }
+
     if (routes[path]) {
       url.pathname = routes[path];
       return env.ASSETS.fetch(new Request(url, request));
