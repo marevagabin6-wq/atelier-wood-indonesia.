@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Journal by Atelier Wood Indonesia — notes on Indonesian timber, natural grain, material character and thoughtful wood selection.">
+<title>Journal | Atelier Wood Indonesia</title>
+<style>
+:root{--ink:#28251f;--muted:#777166;--paper:#f6f4ef;--line:#ded9cf;--wood:#8b7254}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+header{border-bottom:1px solid var(--line);background:#faf9f6}
+.nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.brand{font-family:Georgia,serif;font-size:19px;letter-spacing:2px;color:var(--ink);text-decoration:none;white-space:nowrap}.brand small{display:block;font:10px Arial,sans-serif;letter-spacing:4px;text-align:center;margin-top:3px}
+.links{display:flex;gap:23px;flex-wrap:wrap}.links a{font-size:12px;letter-spacing:.4px;color:#5d584e;text-decoration:none}.links a:hover{color:var(--wood)}
+.btn{border:1px solid #88765f;padding:10px 15px;color:var(--ink);font-size:11px;text-decoration:none;letter-spacing:.6px;white-space:nowrap}
+.hero{padding:86px 0 58px;max-width:780px}.eyebrow{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--wood)}h1{font:normal clamp(42px,6vw,68px)/1.08 Georgia,serif;letter-spacing:-1.8px;margin:18px 0 20px}.intro{font:17px/1.8 Georgia,serif;color:#6c665c;max-width:680px}
+.rule{border-top:1px solid var(--line);margin:0 0 32px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;padding-bottom:90px}
+article{background:#fbfaf7;border:1px solid var(--line);padding:30px;min-height:245px;display:flex;flex-direction:column}
+.number{font-size:10px;letter-spacing:1.8px;color:var(--wood)}h2{font:normal 27px/1.2 Georgia,serif;margin:17px 0 12px}article p{font-size:13px;line-height:1.8;color:var(--muted);margin:0 0 24px}article a{margin-top:auto;font-size:10px;letter-spacing:1.4px;text-decoration:none;color:var(--ink);border-bottom:1px solid #b7a58e;padding-bottom:5px;width:max-content}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:11px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot a{color:var(--muted);text-decoration:none;margin-left:18px}
+@media(max-width:760px){.nav{padding:18px 0;align-items:flex-start;flex-wrap:wrap}.links{order:3;width:100%;gap:14px}.btn{margin-left:auto}.hero{padding:58px 0 40px}.grid{grid-template-columns:1fr;gap:14px}article{min-height:220px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="index.html">ATELIER WOOD<small>INDONESIA</small></a>
+<nav class="links"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="collections.html">Collections</a><a href="supply.html">Our Supply</a><a href="quality.html">Quality</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></nav>
+<a class="btn" href="contact.html">Request a quotation ↗</a>
+</div></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">Atelier Wood Indonesia · Journal</div><h1>Stories in the grain.<br>Notes from the material.</h1><p class="intro">A closer look at Indonesian wood, its natural character, and the considerations behind selecting distinctive timber. Thoughtful notes from our work with the material.</p></section>
+<div class="rule"></div>
+<section class="grid">
+<article><div class="number">FIELD NOTE 01 · MATERIAL CHARACTER</div><h2>Reading the character of natural wood</h2><p>Colour, grain direction, figure and natural variation all contribute to the identity of a piece. Learn what to observe before choosing a board or slab.</p><a href="contact.html">DISCUSS A MATERIAL ↗</a></article>
+<article><div class="number">FIELD NOTE 02 · FIGURED WOOD</div><h2>Understanding burl and figured grain</h2><p>Burl eyes, curls and rippling patterns are formed by the wood itself. Their appearance can change with light, viewing angle and finishing.</p><a href="collections.html">EXPLORE THE COLLECTION ↗</a></article>
+<article><div class="number">FIELD NOTE 03 · SELECTION</div><h2>What to check before selecting a slab</h2><p>Dimensions, weight, moisture content, surface condition and intended application should be reviewed together before a material is confirmed for a project.</p><a href="contact.html">MAKE AN INQUIRY ↗</a></article>
+<article><div class="number">FIELD NOTE 04 · CRAFT & APPLICATION</div><h2>One material, many possibilities</h2><p>Distinctive timber can become furniture, interior accents, instrument components or collectible craft. The right application begins with understanding the piece.</p><a href="collections.html">VIEW AVAILABLE PIECES ↗</a></article>
+</section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 Atelier Wood Indonesia · Indonesian Timber · Global Connection</span><div><a href="https://wa.me/6285791153694">WhatsApp</a><a href="https://www.instagram.com/atelierwoodindonesia_/">Instagram</a><a href="mailto:atelierwoodindonesia@gmail.com">Email</a></div></div></footer>
+</body></html>
