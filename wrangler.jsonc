@@ -5,29 +5,5 @@
   "compatibility_date": "2026-12-30",
   "assets": {
     "directory": ".",
-    "binding": "ASSETS",
-    "run_worker_first": [
-      "/home",
-      "/about",
-      "/supply",
-      "/quality",
-      "/contact",
-      "/collections",
-      "/journal",
-      "/teak",
-      "/mahogany",
-      "/mango",
-      "/spalted-tamarind",
-      "/amboyna-burl",
-      "/brown-curly-wood",
-      "/camphor-wood",
-      "/teak-burl",
-      "/suren-wood",
-      "/asean-rosewood",
-      "/mango-curly-wood",
-      "/amboyna-burl-large",
-      "/amboyna-sunburst-burl",
-      "/merbau-wood"
-    ]
-  }
+    "binding": "ASSETS"}
 }
