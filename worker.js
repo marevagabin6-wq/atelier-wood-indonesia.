@@ -10,7 +10,12 @@ var worker_default = {
     // Rewriting / to /index.html here can create a redirect loop.
 const routes = {
       "/home": "/home.html",
+      "/about": "/about.html",
+      "/supply": "/supply.html",
+      "/quality": "/quality.html",
+      "/contact": "/contact.html",
       "/collections": "/collections.html",
+      "/journal": "/journal.html",
       "/teak": "/teak.html",
       "/mahogany": "/mahogany.html",
       "/mango": "/mango.html",
