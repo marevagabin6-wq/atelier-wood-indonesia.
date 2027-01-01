@@ -7,6 +7,18 @@
 .hero-slide span{position:relative;z-index:2;margin-bottom:2px}.slide-controls{z-index:3}
 @media(max-width:800px){.hero{grid-template-columns:minmax(0,1fr);gap:24px}.hero-art{height:auto;min-height:0;aspect-ratio:16/11}}
 @media(max-width:580px){.hero-art{height:auto;min-height:0;aspect-ratio:4/3}}
+
+/* FINAL shared product detail layout correction */
+.hero{grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:clamp(24px,3vw,42px);align-items:center}
+.hero>div{min-width:0}
+.hero-art{width:100%;height:auto!important;min-height:0!important;aspect-ratio:16/10;position:relative;overflow:hidden;background:#e8e1d6!important}
+.hero-slide{inset:0;padding:14px;display:flex;align-items:flex-end;justify-content:center;isolation:isolate}
+.hero-slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain!important;object-position:center;background:#e8e1d6;z-index:0}
+.hero-slide[style*="url("]{background-size:contain!important;background-position:center!important;background-repeat:no-repeat!important;background-color:#e8e1d6!important}
+.hero-slide span{position:relative;z-index:2;margin-bottom:2px;padding:6px 9px;background:rgba(38,29,22,.62);color:#fff8ed}
+.slide-controls{z-index:3}
+@media(max-width:800px){.hero{grid-template-columns:minmax(0,1fr);gap:24px}.hero-art{height:auto!important;min-height:0!important;aspect-ratio:16/11}}
+@media(max-width:580px){.hero-art{height:auto!important;min-height:0!important;aspect-ratio:4/3}}
 </style><link rel="icon" type="image/png" href="assets/atelier-watermark.png"></head><body><header><div class="wrap nav"><a class="brand" href="home.html"><img class="brand-logo" src="assets/atelier-watermark.png" alt="Atelier Wood Indonesia logo"><span><strong>ATELIER WOOD</strong><small>INDONESIA</small></span></a><nav class="links"><a href="home.html">Home</a><a href="about.html">About Us</a><a href="collections.html">Collections</a><a href="supply.html">Our Supply</a><a href="quality.html">Quality</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></nav><a class="btn" href="contact.html">Request a Quotation ↗</a></div></header><main>
 <section class="wrap hero"><div><div class="eyebrow">Timber profile · 01</div><h1 class="serif">A closer study of teak.</h1><p>Explore the visual character, product forms, and verified lot information for teak timber offered through Atelier Wood Indonesia.</p><a class="btn" href="contact.html">Ask about this timber ↗</a></div><div class="hero-art"><span>TEAK WOOD · PROFILE</span></div></section>
 <section class="section"><div class="wrap story-grid"><div><div class="eyebrow">01 · Wood story</div><h2 class="serif">The story behind the grain.</h2><p>Every piece of timber carries its own visual identity. This profile is designed to help buyers understand the material through clear photography, measured specifications, and information confirmed for the individual lot.</p></div><div class="story-quote">A material is best understood through its grain, its dimensions, and the details of the individual piece.</div></div></section>
